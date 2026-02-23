@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Grid Theft Monitor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Smart Grid Energy Monitoring</h1>
+  <p class="subtitle">ML-Based Electricity Theft Detection</p>
+
+  <div class="cards">
+  <div class="card main-card">
+    <h3>Power Theft Indicator</h3>
+    <p id="difference">-- W</p>
+  </div>
+</div>
+
+  <div class="status-box">
+    <h2 id="statusText">--</h2>
+    <p id="timestamp">--</p>
+  </div>
+
+  <div class="gauge-container">
+    <canvas id="gauge" width="300" height="150"></canvas>
+    <p>Power Difference Meter</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+.subtitle {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.card {
+  background: #020617;
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(56,189,248,0.15);
+}
+
+.card h3 {
+  color: #38bdf8;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.status-box {
+  margin: 30px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 12px;
+  background: #020617;
+}
+
+.status-box h2 {
+  font-size: 32px;
+}
+
+.status-normal {
+  color: #22c55e;
+}
+
+.status-theft {
+  color: #ef4444;
+}
+
+.gauge-container {
+  margin-top: 30px;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+}
+
+.main-card {
+  max-width: 350px;
+  width: 100%;
+}
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .status-box {
+    width: 95%;
+  }
+
+  .card p {
+    font-size: 24px;
+  }
+
+  #gauge {
+    width: 100%;
+    height: auto;
+  }
+}
